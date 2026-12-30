@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لعبتي القادمة</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --cyan: #22d3ee;
+      --purple: #a855f7;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Tahoma, sans-serif;
+      background: radial-gradient(circle at top, rgba(168,85,247,0.16), transparent 45%),
+                  radial-gradient(circle at 80% 20%, rgba(34,211,238,0.14), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container { max-width: 1050px; margin: 0 auto; padding: 24px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 16px 0; border-bottom: 1px solid var(--border);
+    }
+    .logo { font-weight: 800; font-size: 1.25rem; color: var(--cyan); }
+    nav a { color: var(--muted); text-decoration: none; margin-right: 18px; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    .hero { text-align: center; padding: 56px 0 32px; }
+    .hero h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 12px; }
+    .hero p { color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
+    .game-box {
+      width: 100%; aspect-ratio: 16 / 9;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 10px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+      overflow: hidden;
+    }
+    .badge {
+      padding: 6px 14px; border-radius: 999px; font-size: 0.85rem;
+      background: rgba(34,211,238,0.12); color: var(--cyan); border: 1px solid rgba(34,211,238,0.3);
+    }
+    .sections {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px; margin: 36px 0;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px;
+    }
+    .card h2 { font-size: 1.15rem; margin-bottom: 8px; color: var(--purple); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.9rem;
+      padding: 24px 0; border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">GAME HUB</div>
+      <nav>
+        <a href="#about">عن اللعبة</a>
+        <a href="#controls">التحكم</a>
+        <a href="#updates">التحديثات</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>لعبتي قريباً جداً</h1>
+      <p>صفحة رسمية لعرض اللعبة قبل إطلاقها. لما تجهز اللعبة، هنحطها هنا مباشرة.</p>
+
+      <!-- ضع iframe اللعبة هنا مستقبلاً -->
+      <div class="game-box">
+        <span class="badge">قيد التطوير</span>
+        <strong>مكان اللعبة (16:9)</strong>
+        <span style="color: var(--muted); font-size: 0.9rem;">سيتم إضافة رابط أو ملف اللعبة لاحقاً</span>
+      </div>
+    </section>
+
+    <section class="sections">
+      <div class="card" id="about">
+        <h2>عن اللعبة</h2>
+        <p>تجربة لعب جديدة قيد التطوير حالياً، وهنا هتظهر التفاصيل الكاملة بمجرد جاهزيتها.</p>
+      </div>
+      <div class="card" id="controls">
+        <h2>طريقة اللعب والتحكم</h2>
+        <p>سيتم نشر أزرار التحكم والاختصارات الخاصة بالكمبيوتر والموبايل فور الإطلاق.</p>
+      </div>
+      <div class="card" id="updates">
+        <h2>آخر التحديثات</h2>
+        <p>تم إطلاق صفحة الموقع بنجاح كخطوة أولى قبل رفع اللعبة.</p>
+      </div>
+    </section>
+
+    <footer>
+      جميع الحقوق محفوظة © 2026
+    </footer>
+  </div>
+</body>
+</html>
